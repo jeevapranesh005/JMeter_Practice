@@ -1,0 +1,139 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+0,0,teams.events.data.microsoft.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+1784298976294,3,/docs/common/netcheck.gif-2,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (ssl.gstatic.com),,text,false,,2124,0,0,0,https://ssl.gstatic.com/docs/common/netcheck.gif?zx=lgkw0c5qxazn,0,0,3
+1784298975280,1702,/domainreliability/upload-1,200,OK,,text,true,,806,874,0,0,https://beacons2.gvt2.com/domainreliability/upload,1702,0,1149
+1784298979173,407,/domainreliability/upload-3,200,OK,,text,true,,806,645,0,0,https://beacons4.gvt2.com/domainreliability/upload,407,0,252
+1784298982784,8,/search/warmup.html-4,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (www.google.com),,text,false,,2123,0,0,0,https://www.google.com/search/warmup.html,0,0,8
+1784298984184,3,/web/index.php/auth/login-7,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (opensource-demo.orangehrmlive.com),,text,false,,2142,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,3
+1784298983706,540,/domainreliability/upload-5,200,OK,,text,true,,806,662,0,0,https://beacons3.gvt2.com/domainreliability/upload,540,0,406
+1784298984179,292,/domainreliability/upload-6,200,OK,,text,true,,806,879,0,0,https://beacons4.gvt2.com/domainreliability/upload,292,0,158
+1784298986514,353,/docs/common/netcheck.gif-9,200,OK,,bin,true,,819,865,0,0,https://ssl.gstatic.com/docs/common/netcheck.gif?zx=miaopgig419z,352,0,227
+1784298990471,1,/web/index.php/auth/login-10,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,1
+1784298991453,0,/web/index.php/auth/login-12,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,0
+1784298991608,1,/web/index.php/auth/login-14,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,1
+1784298991740,0,/web/index.php/auth/login-16,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,0
+1784298991849,1,/web/index.php/auth/login-18,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,1
+1784298991951,1,/web/index.php/auth/login-20,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: opensource-demo.orangehrmlive.com,,text,false,,1856,0,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,1
+1784299051761,3,/search/warmup.html-22,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (www.google.com),,text,false,,2123,0,0,0,https://www.google.com/search/warmup.html,0,0,3
+1784299052299,829,/web/index.php/auth/login-23,200,OK,,text,true,,2179,780,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,826,0,489
+1784299053428,713,/web/index.php/core/i18n/messages-24,304,Not Modified,,,true,,856,816,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,392
+1784299061825,2,/extensions/marketplace.json-25,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (main.vscode-cdn.net),,text,false,,2128,0,0,0,https://main.vscode-cdn.net/extensions/marketplace.json,0,0,2
+1784299072853,1156,/web/index.php/auth/validate-26,302,Found,,text,true,,1529,1129,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,1155,0,537
+1784299074038,737,/web/index.php/auth/login-27,200,OK,,text,true,,2246,857,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,736,0,389
+1784299074931,711,/web/index.php/core/i18n/messages-28,304,Not Modified,,,true,,856,783,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,404
+1784299104682,460,/search/warmup.html-29,200,OK,,text,true,,1872,880,0,0,https://www.google.com/search/warmup.html,460,0,277
+1784299105124,1935,/web/index.php/auth/login-30,200,OK,,text,true,,2179,780,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,1933,0,383
+1784299107402,1980,/web/index.php/core/i18n/messages-31,304,Not Modified,,,true,,856,783,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,416
+1784299125814,2258,/web/index.php/auth/validate-32,302,Found,,text,true,,1647,1131,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,2257,0,576
+1784299128104,2604,/web/index.php/dashboard/index-33,200,OK,,text,true,,2810,862,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,2602,0,376
+1784299130840,1404,/web/index.php/core/i18n/messages-34,304,Not Modified,,,true,,856,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,519
+1784299132417,658,/web/images/orangehrm-logo.png-36,200,OK,,bin,true,,3646,732,0,0,https://opensource-demo.orangehrmlive.com/web/images/orangehrm-logo.png?v=1783336755185,657,0,401
+1784299132900,346,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA-41,200,OK,,text,true,,502,560,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA?alt=proto,345,0,215
+1784299132356,917,/web/images/orange.png-35,200,OK,,bin,true,,17527,724,0,0,https://opensource-demo.orangehrmlive.com/web/images/orange.png?v=1783336755185,916,0,420
+1784299132445,2465,/web/index.php/api/v2/dashboard/employees/time-at-work-40,200,OK,,text,true,,2111,830,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/time-at-work?timezoneOffset=5.5&currentDate=2026-07-17&currentTime=20%3A08,2464,0,463
+1784299133287,1733,/web/index.php/api/v2/dashboard/shortcuts-43,200,OK,,text,true,,1112,755,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/shortcuts,1732,0,409
+1784299133090,2278,/web/index.php/api/v2/dashboard/employees/action-summary-42,200,OK,,text,true,,1025,770,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/action-summary,2277,0,386
+1784299133465,2036,/web/index.php/api/v2/dashboard/employees/subunit-46,200,OK,,text,true,,1255,763,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/subunit,2036,0,412
+1784299133417,2264,/web/index.php/api/v2/buzz/feed-44,200,OK,,text,true,,3236,744,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/buzz/feed?limit=5&offset=0&sortOrder=DESC&sortField=share.createdAtUtc,2263,0,390
+1784299133456,2432,/web/index.php/api/v2/dashboard/employees/leaves-45,200,OK,,text,true,,995,778,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/leaves?date=2026-07-17,2431,0,395
+1784299134924,1452,/web/index.php/api/v2/dashboard/employees/locations-47,200,OK,,text,true,,1266,765,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/locations,1451,0,447
+1784299135047,1427,/web/index.php/events/push-48,200,OK,,text,true,,981,773,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/events/push,1426,0,500
+1784299135712,1631,/web/index.php/pim/viewPhoto/empNumber/22-51,200,OK,,bin,true,,33922,727,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/22,1625,0,426
+1784299135385,1958,/web/index.php/pim/viewPhoto/empNumber/7-49,200,OK,,bin,true,,157905,726,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,1497,0,462
+1784299135904,1747,/web/index.php/pim/viewPhoto/empNumber/11-52,200,OK,,bin,true,,22842,727,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/11,1736,0,397
+1784299136486,1491,/web/index.php/pim/viewPhoto/empNumber/9-54,200,OK,,bin,true,,19558,726,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/9,1490,0,452
+1784299136392,2097,/web/index.php/buzz/photo/9-53,200,OK,,bin,true,,124621,713,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/buzz/photo/9,1697,0,375
+1784299143700,1966,/web/index.php/pim/viewPimModule-55,302,Found,,text,true,,1579,843,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPimModule,1965,0,633
+1784299145690,1605,/web/index.php/pim/viewEmployeeList-56,200,OK,,text,true,,2991,846,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList,1604,0,447
+1784299147386,1756,/web/index.php/core/i18n/messages-57,304,Not Modified,,,true,,856,793,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,445
+1784299149359,510,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSSgkX2iawkUyp1hINDZFhlU4qBhgBIAA4ABILDZFhlU4qBBgBIAcSDQ2RYZVOKgYYASAAOAAhWpaDjallhAQpWpaDjallhAQyAiAFEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhyNIr3wL12Qop6E8bpikV0W4yAA==-63,200,OK,,text,true,,519,664,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSSgkX2iawkUyp1hINDZFhlU4qBhgBIAA4ABILDZFhlU4qBBgBIAcSDQ2RYZVOKgYYASAAOAAhWpaDjallhAQpWpaDjallhAQyAiAFEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhyNIr3wL12Qop6E8bpikV0W4yAA==?alt=proto,509,0,186
+1784299149289,1615,/web/index.php/api/v2/admin/job-titles-62,200,OK,,text,true,,5038,765,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/job-titles?limit=0,1614,0,410
+1784299149223,1874,/web/index.php/pim/viewPhoto/empNumber/7-58,304,Not Modified,,,true,,856,794,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,474
+1784299149264,2548,/web/index.php/api/v2/pim/employees-59,200,OK,,text,true,,14011,859,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?limit=50&offset=0&model=detailed&includeEmployees=onlyCurrent&sortField=employee.firstName&sortOrder=ASC,2547,0,437
+1784299149289,2597,/web/index.php/api/v2/admin/subunits-61,200,OK,,text,true,,2336,755,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/subunits,2596,0,443
+1784299149272,2716,/web/index.php/api/v2/admin/employment-statuses-60,200,OK,,text,true,,1235,774,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/employment-statuses?limit=0,2716,0,430
+1784299160552,3951,/web/index.php/pim/addEmployee-64,200,OK,,text,true,,3007,846,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee,3949,0,424
+1784299164646,1795,/web/index.php/core/i18n/messages-65,304,Not Modified,,,true,,856,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,400
+1784299166659,404,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSXwk1lkgr84RduRIPDWtomm4qCBAHGAEgBTgFEg8NMSPUKyoIEAAYASABOAESDw1Pnif4KggQBBgBIAQ4BBILDZFhlU4qBBgBIAch0bnH-GOJbckp0bnH-GOJbckyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUh4azeYOFl5Tcp6E8bpikV0W4yAA==-69,200,OK,,text,true,,542,692,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSXwk1lkgr84RduRIPDWtomm4qCBAHGAEgBTgFEg8NMSPUKyoIEAAYASABOAESDw1Pnif4KggQBBgBIAQ4BBILDZFhlU4qBBgBIAch0bnH-GOJbckp0bnH-GOJbckyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUh4azeYOFl5Tcp6E8bpikV0W4yAA==?alt=proto,403,0,134
+1784299166538,1957,/web/index.php/pim/viewPhoto/empNumber/7-66,304,Not Modified,,,true,,856,789,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,408
+1784299166575,3050,/web/index.php/api/v2/pim/employees-68,200,OK,,text,true,,6900,749,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,3049,0,466
+1784299197536,960,/web/index.php/api/v2/core/validation/unique-70,200,OK,,text,true,,972,752,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=0455&entityName=Employee&attributeName=employeeId,960,0,367
+1784299198542,809,/web/index.php/api/v2/pim/employees-71,200,OK,,text,true,,1072,869,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,807,0,399
+1784299201912,1009,/web/index.php/pim/viewPersonalDetails/empNumber/255-72,200,OK,,text,true,,5516,843,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/255,1008,0,582
+1784299202997,1056,/web/index.php/core/i18n/messages-73,304,Not Modified,,,true,,856,810,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,721
+1784299204284,316,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASACOAISDQ2RYZVOKgYYASACOAIhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhQt_ixYyy6dwp6E8bpikV0W4yAA==-80,200,OK,,text,true,,576,768,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjUSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASACOAISDQ2RYZVOKgYYASACOAIhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhQt_ixYyy6dwp6E8bpikV0W4yAA==?alt=proto,315,0,168
+1784299204134,672,/web/index.php/pim/viewPhoto/empNumber/7-74,304,Not Modified,,,true,,856,811,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,361
+1784299204164,699,/web/index.php/pim/viewPhoto/empNumber/255-75,200,OK,,bin,true,,5713,750,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/255,698,0,348
+1784299204243,729,/web/index.php/api/v2/pim/employees/255-77,200,OK,,text,true,,1072,713,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255,728,0,362
+1784299204236,777,/web/index.php/api/v2/pim/employees/255/personal-details-76,200,OK,,text,true,,1230,792,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/personal-details,776,0,380
+1784299204250,797,/web/index.php/api/v2/pim/employees/255/custom-fields-79,200,OK,,text,true,,1209,805,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/custom-fields?screen=personal,796,0,370
+1784299204246,841,/web/index.php/api/v2/leave/workweek-78,200,OK,,text,true,,1001,724,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,840,0,392
+1784299204823,716,/web/index.php/api/v2/pim/employees/255/screen/personal/attachments-81,200,OK,,text,true,,1005,821,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/screen/personal/attachments?limit=50&offset=0,715,0,370
+1784299204874,727,/web/index.php/api/v2/leave/holidays-82,200,OK,,text,true,,2780,748,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,727,0,361
+1784299205035,838,/web/index.php/api/v2/pim/employees-83,200,OK,,text,true,,6886,709,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,837,0,368
+1784299205099,817,/web/index.php/api/v2/leave/workweek-84,200,OK,,text,true,,1001,724,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,816,0,438
+1784299205613,753,/web/index.php/api/v2/leave/holidays-85,200,OK,,text,true,,2780,748,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,752,0,401
+1784299225273,255,/docs/common/netcheck.gif-86,200,OK,,bin,true,,819,865,0,0,https://ssl.gstatic.com/docs/common/netcheck.gif?zx=4y98xjdyvpyz,254,0,181
+1784299226106,393,/domainreliability/upload-88,200,OK,,text,true,,806,1218,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,393,0,245
+1784299226105,468,/domainreliability/upload-87,307,Temporary Redirect,,text,true,,867,861,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,468,0,331
+1784299227010,1140,/web/index.php/api/v2/pim/employees/255/personal-details-89,200,OK,,text,true,,1228,1009,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/personal-details,1139,0,582
+1784299231391,468,/domainreliability/upload-redirected-90,200,OK,,text,true,,806,869,0,0,https://beacons5.gvt3.com/domainreliability/upload-redirected,468,0,353
+1784299250556,350,/docs/common/netcheck.gif-91,200,OK,,bin,true,,819,865,0,0,https://ssl.gstatic.com/docs/common/netcheck.gif?zx=wiqootxlewmt,348,0,208
+1784299272870,994,/web/index.php/api/v2/pim/employees/255/personal-details-92,200,OK,,text,true,,1240,1059,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/personal-details,993,0,520
+1784299280970,277,/docs/common/netcheck.gif-93,200,OK,,bin,true,,819,865,0,0,https://ssl.gstatic.com/docs/common/netcheck.gif?zx=o8dos5koa7vt,277,0,176
+1784299284174,780,/web/index.php/api/v2/pim/employees/255/custom-fields-94,200,OK,,text,true,,1209,861,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/255/custom-fields,779,0,398
+0,0,config.teams.microsoft.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,ecs.nel.measure.office.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+1784299299189,498,/vscode/ab-96,200,OK,,text,true,,3251,459,0,0,https://default.exp-tas.com/vscode/ab,477,0,392
+1784299299188,499,/vscode/ab-95,200,OK,,text,true,,3176,515,0,0,https://default.exp-tas.com/vscode/ab,478,0,389
+1784299299195,548,/vscode/ab-97,200,OK,,text,true,,3175,471,0,0,https://default.exp-tas.com/vscode/ab,548,0,400
+1784299299669,440,/vscode/ab-98,200,OK,,text,true,,3175,514,0,0,https://default.exp-tas.com/vscode/ab,438,0,207
+1784299305327,2,/chrome-variations/seed-99,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (clientservices.googleapis.com),,text,false,,2138,0,0,0,https://clientservices.googleapis.com/chrome-variations/seed?osname=win&channel=stable&milestone=150,0,0,2
+1784299314788,1628,/web/index.php/auth/logout-100,302,Found,,text,true,,1622,859,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/logout,1627,0,1229
+1784299316437,797,/web/index.php/auth/login-101,200,OK,,text,true,,2201,858,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,796,0,457
+1784299317351,746,/web/index.php/core/i18n/messages-102,304,Not Modified,,,true,,856,783,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,412
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+1784299357360,267,/vscode/ab-103,200,OK,,text,true,,8601,1578,0,0,https://default.exp-tas.com/vscode/ab,265,0,167
+0,0,tfl.nel.measure.office.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+1784299362531,420,/extensions/marketplace.json-104,200,OK,,text,true,,72113,362,0,0,https://main.vscode-cdn.net/extensions/marketplace.json,299,0,208
+1784299367439,19,/uma/v2-105,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (clientservices.googleapis.com),,text,false,,2138,0,0,0,https://clientservices.googleapis.com/uma/v2,0,0,19
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+1784299376683,562,/RotateBoundCookies-106,401,Unauthorized,,text,false,,2546,4579,0,0,https://accounts.google.com/RotateBoundCookies,562,0,367
+1784299377266,336,/domainreliability/upload-107,200,OK,,text,true,,806,667,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,336,0,204
+1784299377268,366,/domainreliability/upload-108,200,OK,,text,true,,806,667,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,366,0,176
+1784299377358,436,/RotateBoundCookies-109,200,OK,,text,true,,3625,5129,0,0,https://accounts.google.com/RotateBoundCookies,436,0,193
+1784299395235,1,/c2dm/register3-110,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (android.clients.google.com),,text,false,,2135,0,0,0,https://android.clients.google.com/c2dm/register3,0,0,1
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.events.data.microsoft.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.events.data.microsoft.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,teams.live.com:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
+0,0,statics.teams.cdn.live.net:443,,"Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1290,0,0,0,null,0,0,0
