@@ -1,0 +1,1308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="501" it="0" lt="0" ct="218" ts="1784528068356" s="true" lb="/-1" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sby="737" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Mon, 20 Jul 2026 06:14:27 GMT
+Expires: Mon, 20 Jul 2026 06:14:37 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=3ea52400-ca85-cea7-9e81-c3d2fa4fe128</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/</java.net.URL>
+</httpSample>
+<httpSample t="383" it="0" lt="0" ct="96" ts="1784528070010" s="true" lb="/config.json-18" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sby="680" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Mon, 20 Jul 2026 06:14:28 GMT
+Expires: Mon, 20 Jul 2026 06:14:38 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Accept: application/json, text/javascript, */*; q=0.01
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+X-Requested-With: XMLHttpRequest
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=3ea52400-ca85-cea7-9e81-c3d2fa4fe128</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/config.json</java.net.URL>
+</httpSample>
+<httpSample t="551" it="0" lt="550" ct="143" ts="1784528074880" s="true" lb="/entries-20" rc="200" rm="OK" tn="" dt="text" de="" by="1665" sby="556" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: application/json
+vary: Accept-Encoding
+vary: Origin
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+x-cloud-trace-context: 5d4becbba684c5217552ac2cef231596
+date: Mon, 20 Jul 2026 06:14:33 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Accept: */*
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: api.demoblaze.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">{&quot;Items&quot;:[{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420\n processor and it comes with 3GB of RAM. The phone packs 32GB of \ninternal storage cannot be expanded. &quot;,&quot;id&quot;:1,&quot;img&quot;:&quot;imgs/galaxy_s6.jpg&quot;,&quot;price&quot;:360.0,&quot;title&quot;:&quot;Samsung galaxy s6&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 processor and it comes with 2GB of RAM. &quot;,&quot;id&quot;:2,&quot;img&quot;:&quot;imgs/Lumia_1520.jpg&quot;,&quot;price&quot;:820.0,&quot;title&quot;:&quot;Nokia lumia 1520&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Motorola Google Nexus 6 is powered by 2.7GHz quad-core Qualcomm Snapdragon 805 processor and it comes with 3GB of RAM.&quot;,&quot;id&quot;:3,&quot;img&quot;:&quot;imgs/Nexus_6.jpg&quot;,&quot;price&quot;:650.0,&quot;title&quot;:&quot;Nexus 6&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Samsung Galaxy S7 is powered by 1.6GHz octa-core it comes with 4GB \nof RAM. The phone packs 32GB of internal storage that can be expanded up\n to 200GB via a microSD card.&quot;,&quot;id&quot;:4,&quot;img&quot;:&quot;imgs/galaxy_s6.jpg&quot;,&quot;price&quot;:800.0,&quot;title&quot;:&quot;Samsung galaxy s7&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;It comes with 1GB of RAM. The phone packs 16GB of internal storage \ncannot be expanded. As far as the cameras are concerned, the Apple \niPhone 6 packs a 8-megapixel primary camera on the rear and a \n1.2-megapixel front shooter for selfies.&quot;,&quot;id&quot;:5,&quot;img&quot;:&quot;imgs/iphone_6.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Iphone 6 32gb&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;Sony Xperia Z5 Dual smartphone was launched in September 2015. The phone\n comes with a 5.20-inch touchscreen display with a resolution of 1080 \npixels by 1920 pixels at a PPI of 424 pixels per inch.&quot;,&quot;id&quot;:6,&quot;img&quot;:&quot;imgs/xperia_z5.jpg&quot;,&quot;price&quot;:320.0,&quot;title&quot;:&quot;Sony xperia z5&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The HTC One M9 is powered by 1.5GHz octa-core Qualcomm Snapdragon 810 \nprocessor and it comes with 3GB of RAM. The phone packs 32GB of internal\n storage that can be expanded up to 128GB via a microSD card. &quot;,&quot;id&quot;:7,&quot;img&quot;:&quot;imgs/HTC_M9.jpg&quot;,&quot;price&quot;:700.0,&quot;title&quot;:&quot;HTC One M9&quot;},{&quot;cat&quot;:&quot;notebook&quot;,&quot;desc&quot;:&quot;Sony is so confident that the VAIO S is a superior ultraportable laptop \nthat the company proudly compares the notebook to Apple&apos;s 13-inch \nMacBook Pro. And in a lot of ways this notebook is better, thanks to a \nlighter weight.&quot;,&quot;id&quot;:8,&quot;img&quot;:&quot;imgs/sony_vaio_5.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Sony vaio i5&quot;},{&quot;cat&quot;:&quot;notebook&quot;,&quot;desc&quot;:&quot;REVIEW\n \nSony is so confident that the VAIO S is a superior \nultraportable laptop that the company proudly compares the notebook to \nApple&apos;s 13-inch MacBook Pro. And in a lot of ways this notebook is \nbetter, thanks to a lighter weight, higher-resolution display, more \nstorage space, and a Blu-ray drive. &quot;,&quot;id&quot;:9,&quot;img&quot;:&quot;imgs/sony_vaio_5.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Sony vaio i7\n&quot;}],&quot;LastEvaluatedKey&quot;:{&quot;id&quot;:&quot;9&quot;}}
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://api.demoblaze.com/entries</java.net.URL>
+</httpSample>
+<httpSample t="176" it="0" lt="173" ct="112" ts="1784528079184" s="true" lb="/about_demo_hls_2M.m3u8-28" rc="206" rm="Partial Content" tn="" dt="text" de="" by="5896" sby="558" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 206 Partial Content
+X-GUploader-UploadID: AKhXX7JVnTuKLWdLOzQbUffbb-qmMoWP2XEC1HQfbJVk-yKQDu3KV1F4NdPApsVQXBFBSVURHMwtmmA
+x-goog-generation: 1568384855428645
+x-goog-metageneration: 1
+x-goog-stored-content-encoding: identity
+x-goog-stored-content-length: 5078
+x-goog-hash: crc32c=nDKndw==
+x-goog-hash: md5=Vodn6qhupwGOPYMAtSHjZA==
+x-goog-storage-class: STANDARD
+Accept-Ranges: bytes
+Server: UploadServer
+Date: Mon, 20 Jul 2026 06:03:26 GMT
+Expires: Mon, 20 Jul 2026 07:03:26 GMT
+Cache-Control: public, max-age=3600
+Age: 671
+Last-Modified: Fri, 13 Sep 2019 14:27:35 GMT
+ETag: &quot;568767eaa86ea7018e3d8300b521e364&quot;
+Content-Type: binary/octet-stream
+Vary: Origin
+Content-Range: bytes 0-5077/5078
+Content-Length: 5078
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Range: bytes=0-
+Accept: */*
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: hls.demoblaze.com
+Accept-Encoding: gzip, identity;q=1, *;q=0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: video
+</requestHeader>
+  <responseData class="java.lang.String">#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:0
+#EXT-X-ALLOW-CACHE:YES
+#EXT-X-TARGETDURATION:13
+#EXTINF:12.066667,
+about_demo_hls_2M00000.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00001.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00002.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00003.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00004.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00005.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00006.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00007.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00008.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00009.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00010.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00011.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00012.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00013.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00014.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00015.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00016.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00017.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00018.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00019.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00020.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00021.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00022.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00023.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00024.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00025.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00026.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00027.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00028.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00029.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00030.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00031.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00032.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00033.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00034.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00035.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00036.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00037.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00038.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00039.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00040.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00041.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00042.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00043.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00044.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00045.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00046.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00047.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00048.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00049.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00050.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00051.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00052.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00053.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00054.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00055.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00056.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00057.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00058.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00059.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00060.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00061.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00062.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00063.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00064.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00065.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00066.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00067.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00068.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00069.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00070.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00071.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00072.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00073.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00074.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00075.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00076.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00077.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00078.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00079.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00080.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00081.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00082.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00083.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00084.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00085.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00086.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00087.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00088.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00089.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00090.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00091.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00092.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00093.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00094.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00095.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00096.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00097.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00098.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00099.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00100.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00101.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00102.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00103.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00104.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00105.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00106.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00107.ts
+#EXTINF:12.000000,
+about_demo_hls_2M00108.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00109.ts
+#EXTINF:9.000000,
+about_demo_hls_2M00110.ts
+#EXTINF:10.133333,
+about_demo_hls_2M00111.ts
+#EXT-X-ENDLIST
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://hls.demoblaze.com/about_demo_hls_2M.m3u8</java.net.URL>
+</httpSample>
+<httpSample t="424" it="0" lt="424" ct="117" ts="1784528087221" s="true" lb="/login-29" rc="200" rm="OK" tn="" dt="text" de="utf-8" by="472" sby="511" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: text/html; charset=utf-8
+allow: OPTIONS, POST
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+access-control-allow-headers: content-type
+access-control-allow-methods: DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT
+vary: Origin
+x-cloud-trace-context: 8ad84c7a775085d8565f9690c886b3ce;o=1
+date: Mon, 20 Jul 2026 06:14:45 GMT
+server: Google Frontend
+Content-Length: 0
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Access-Control-Request-Method: POST
+Accept: */*
+Host: api.demoblaze.com
+Access-Control-Request-Headers: content-type
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">OPTIONS</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://api.demoblaze.com/login</java.net.URL>
+</httpSample>
+<httpSample t="257" it="0" lt="257" ct="147" ts="1784528088305" s="true" lb="/domainreliability/upload-31" rc="200" rm="OK" tn="" dt="text" de="utf-8" by="806" sby="661" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Report-To: {&quot;group&quot;:&quot;ntbdioescrec:47:0&quot;,&quot;max_age&quot;:2592000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://csp.withgoogle.com/csp/report-to/scaffolding/ntbdioescrec:47:0&quot;}],}
+NEL: {&quot;failure_fraction&quot;:1,&quot;include_subdomains&quot;:false,&quot;max_age&quot;:300,&quot;report_to&quot;:&quot;nel&quot;,&quot;success_fraction&quot;:0.25}
+Content-Type: application/javascript; charset=utf-8
+Content-Security-Policy-Report-Only: script-src &apos;none&apos;; form-action &apos;none&apos;; frame-src &apos;none&apos;; report-uri https://csp.withgoogle.com/csp/scaffolding/ntbdioescrec:47:0
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to=ntbdioescrec:47:0
+Date: Mon, 20 Jul 2026 06:14:46 GMT
+Server: Domain Reliability Server
+Content-Length: 0
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Host: beacons.gcp.gvt2.com
+Content-Type: application/json; charset=utf-8
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Content-Length: 303
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;entries&quot;:[{&quot;failure_data&quot;:{&quot;custom_error&quot;:&quot;net::ERR_ABORTED&quot;},&quot;network_changed&quot;:false,&quot;protocol&quot;:&quot;QUIC&quot;,&quot;request_age_ms&quot;:60554,&quot;request_elapsed_ms&quot;:0,&quot;sample_rate&quot;:1.0,&quot;server_ip&quot;:&quot;142.251.155.119:443&quot;,&quot;status&quot;:&quot;aborted&quot;,&quot;url&quot;:&quot;https://www.google.com/search&quot;,&quot;was_proxied&quot;:false}],&quot;reporter&quot;:&quot;chrome&quot;}</queryString>
+  <java.net.URL>https://beacons.gcp.gvt2.com/domainreliability/upload</java.net.URL>
+</httpSample>
+<httpSample t="466" it="0" lt="458" ct="118" ts="1784528088304" s="true" lb="/login-30" rc="200" rm="OK" tn="" dt="text" de="" by="564" sby="657" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: application/json
+vary: Accept-Encoding
+vary: Origin
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+x-cloud-trace-context: acd187eb002d5c0db53710cecaa88c94
+date: Mon, 20 Jul 2026 06:14:46 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Accept: */*
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: api.demoblaze.com
+Content-Type: application/json
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+Content-Length: 50
+</requestHeader>
+  <responseData class="java.lang.String">&quot;Auth_token: amVldnMxNzg1MTI4&quot;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;username&quot;:&quot;jeevs&quot;,&quot;password&quot;:&quot;MTIzNDU2Nzg5MA==&quot;}</queryString>
+  <java.net.URL>https://api.demoblaze.com/login</java.net.URL>
+</httpSample>
+<httpSample t="399" it="0" lt="0" ct="107" ts="1784528088824" s="true" lb="/-32" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sby="833" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Mon, 20 Jul 2026 06:14:47 GMT
+Expires: Mon, 20 Jul 2026 06:14:57 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://www.demoblaze.com/
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=3ea52400-ca85-cea7-9e81-c3d2fa4fe128; tokenp_=amVldnMxNzg1MTI4</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/</java.net.URL>
+</httpSample>
+<httpSample t="469" it="0" lt="0" ct="157" ts="1784528090558" s="true" lb="/config.json-48" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sby="706" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Mon, 20 Jul 2026 06:14:49 GMT
+Expires: Mon, 20 Jul 2026 06:14:59 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Accept: application/json, text/javascript, */*; q=0.01
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+X-Requested-With: XMLHttpRequest
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=3ea52400-ca85-cea7-9e81-c3d2fa4fe128; tokenp_=amVldnMxNzg1MTI4</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/config.json</java.net.URL>
+</httpSample>
+<httpSample t="376" it="0" lt="376" ct="95" ts="1784528091061" s="true" lb="/check-50" rc="200" rm="OK" tn="" dt="text" de="utf-8" by="468" sby="511" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: text/html; charset=utf-8
+allow: OPTIONS, POST
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+access-control-allow-headers: content-type
+access-control-allow-methods: DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT
+vary: Origin
+x-cloud-trace-context: bea1cdc95fbd5dd96cd8e7a8cce35739
+date: Mon, 20 Jul 2026 06:14:49 GMT
+server: Google Frontend
+Content-Length: 0
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Access-Control-Request-Method: POST
+Accept: */*
+Host: api.demoblaze.com
+Access-Control-Request-Headers: content-type
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">OPTIONS</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://api.demoblaze.com/check</java.net.URL>
+</httpSample>
+<httpSample t="410" it="0" lt="408" ct="117" ts="1784528091077" s="true" lb="/entries-51" rc="200" rm="OK" tn="" dt="text" de="" by="1678" sby="556" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: application/json
+vary: Accept-Encoding
+vary: Origin
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+x-cloud-trace-context: b8e5281a5928d0b980e43c1cef057c86
+date: Mon, 20 Jul 2026 06:14:49 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Accept: */*
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: api.demoblaze.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">{&quot;Items&quot;:[{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Samsung Galaxy S6 is powered by 1.5GHz octa-core Samsung Exynos 7420\n processor and it comes with 3GB of RAM. The phone packs 32GB of \ninternal storage cannot be expanded. &quot;,&quot;id&quot;:1,&quot;img&quot;:&quot;imgs/galaxy_s6.jpg&quot;,&quot;price&quot;:360.0,&quot;title&quot;:&quot;Samsung galaxy s6&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Nokia Lumia 1520 is powered by 2.2GHz quad-core Qualcomm Snapdragon 800 processor and it comes with 2GB of RAM. &quot;,&quot;id&quot;:2,&quot;img&quot;:&quot;imgs/Lumia_1520.jpg&quot;,&quot;price&quot;:820.0,&quot;title&quot;:&quot;Nokia lumia 1520&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Motorola Google Nexus 6 is powered by 2.7GHz quad-core Qualcomm Snapdragon 805 processor and it comes with 3GB of RAM.&quot;,&quot;id&quot;:3,&quot;img&quot;:&quot;imgs/Nexus_6.jpg&quot;,&quot;price&quot;:650.0,&quot;title&quot;:&quot;Nexus 6&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The Samsung Galaxy S7 is powered by 1.6GHz octa-core it comes with 4GB \nof RAM. The phone packs 32GB of internal storage that can be expanded up\n to 200GB via a microSD card.&quot;,&quot;id&quot;:4,&quot;img&quot;:&quot;imgs/galaxy_s6.jpg&quot;,&quot;price&quot;:800.0,&quot;title&quot;:&quot;Samsung galaxy s7&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;It comes with 1GB of RAM. The phone packs 16GB of internal storage \ncannot be expanded. As far as the cameras are concerned, the Apple \niPhone 6 packs a 8-megapixel primary camera on the rear and a \n1.2-megapixel front shooter for selfies.&quot;,&quot;id&quot;:5,&quot;img&quot;:&quot;imgs/iphone_6.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Iphone 6 32gb&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;Sony Xperia Z5 Dual smartphone was launched in September 2015. The phone\n comes with a 5.20-inch touchscreen display with a resolution of 1080 \npixels by 1920 pixels at a PPI of 424 pixels per inch.&quot;,&quot;id&quot;:6,&quot;img&quot;:&quot;imgs/xperia_z5.jpg&quot;,&quot;price&quot;:320.0,&quot;title&quot;:&quot;Sony xperia z5&quot;},{&quot;cat&quot;:&quot;phone&quot;,&quot;desc&quot;:&quot;The HTC One M9 is powered by 1.5GHz octa-core Qualcomm Snapdragon 810 \nprocessor and it comes with 3GB of RAM. The phone packs 32GB of internal\n storage that can be expanded up to 128GB via a microSD card. &quot;,&quot;id&quot;:7,&quot;img&quot;:&quot;imgs/HTC_M9.jpg&quot;,&quot;price&quot;:700.0,&quot;title&quot;:&quot;HTC One M9&quot;},{&quot;cat&quot;:&quot;notebook&quot;,&quot;desc&quot;:&quot;Sony is so confident that the VAIO S is a superior ultraportable laptop \nthat the company proudly compares the notebook to Apple&apos;s 13-inch \nMacBook Pro. And in a lot of ways this notebook is better, thanks to a \nlighter weight.&quot;,&quot;id&quot;:8,&quot;img&quot;:&quot;imgs/sony_vaio_5.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Sony vaio i5&quot;},{&quot;cat&quot;:&quot;notebook&quot;,&quot;desc&quot;:&quot;REVIEW\n \nSony is so confident that the VAIO S is a superior \nultraportable laptop that the company proudly compares the notebook to \nApple&apos;s 13-inch MacBook Pro. And in a lot of ways this notebook is \nbetter, thanks to a lighter weight, higher-resolution display, more \nstorage space, and a Blu-ray drive. &quot;,&quot;id&quot;:9,&quot;img&quot;:&quot;imgs/sony_vaio_5.jpg&quot;,&quot;price&quot;:790.0,&quot;title&quot;:&quot;Sony vaio i7\n&quot;}],&quot;LastEvaluatedKey&quot;:{&quot;id&quot;:&quot;9&quot;}}
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://api.demoblaze.com/entries</java.net.URL>
+</httpSample>
+<httpSample t="406" it="0" lt="404" ct="108" ts="1784528091467" s="true" lb="/check-52" rc="200" rm="OK" tn="" dt="text" de="" by="634" sby="635" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+content-type: application/json
+vary: Accept-Encoding
+vary: Origin
+access-control-allow-origin: https://www.demoblaze.com
+access-control-allow-credentials: true
+x-cloud-trace-context: 8f431f8b445368e9621460afdd57da98
+date: Mon, 20 Jul 2026 06:14:50 GMT
+server: Google Frontend
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-site
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Accept: */*
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: api.demoblaze.com
+Content-Type: application/json
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+Content-Length: 28
+</requestHeader>
+  <responseData class="java.lang.String">{&quot;Item&quot;:{&quot;expiration&quot;:1785128,&quot;token&quot;:&quot;amVldnMxNzg1MTI4&quot;,&quot;username&quot;:&quot;jeevs&quot;}}
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;token&quot;:&quot;amVldnMxNzg1MTI4&quot;}</queryString>
+  <java.net.URL>https://api.demoblaze.com/check</java.net.URL>
+</httpSample>
+<httpSample t="316" it="0" lt="315" ct="223" ts="1784528098689" s="false" lb="/c2dm/register3-60" rc="Non HTTP response code: java.lang.IllegalArgumentException" rm="Non HTTP response message: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1" tn="" dt="text" de="UTF-8" by="486" sby="0" sc="1" ec="1" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 301 Moved Permanently
+Content-Type: text/plain; charset=UTF-8
+Date: Mon, 20 Jul 2026 06:14:57 GMT
+Expires: Mon, 20 Jul 2026 06:14:57 GMT
+Cache-Control: private, max-age=0
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors &apos;self&apos;
+X-XSS-Protection: 1; mode=block
+Server: GSE
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Transfer-Encoding: chunked
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Authorization: AidLogin 5302498006691697406:4228063870656465923
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Host: android.clients.google.com
+Content-Type: application/x-www-form-urlencoded
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+Content-Length: 73
+</requestHeader>
+  <responseData class="java.lang.String">java.lang.IllegalArgumentException: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1&#xd;
+	at org.apache.jmeter.protocol.http.sampler.HTTPHC4Impl.sample(HTTPHC4Impl.java:694)&#xd;
+	at org.apache.jmeter.protocol.http.sampler.HTTPSamplerProxy.sample(HTTPSamplerProxy.java:66)&#xd;
+	at org.apache.jmeter.protocol.http.sampler.HTTPSamplerBase.sample(HTTPSamplerBase.java:1311)&#xd;
+	at org.apache.jmeter.protocol.http.proxy.Proxy.run(Proxy.java:251)&#xd;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">app=com.google.android.gms&amp;device=5302498006691697406&amp;sender=745476177629</queryString>
+  <java.net.URL>https://android.clients.google.com/c2dm/register3</java.net.URL>
+</httpSample>
+<httpSample t="454" it="0" lt="453" ct="161" ts="1784528100107" s="true" lb="/index.html-61" rc="200" rm="OK" tn="" dt="text" de="" by="4882" sby="766" sc="1" ec="0" ng="0" na="0" hn="Tony">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+x-cloud-trace-context: 3830bec5227e937e0b12e96438117c91
+server: Google Frontend
+date: Mon, 20 Jul 2026 06:14:58 GMT
+expires: Mon, 20 Jul 2026 06:15:08 GMT
+Cache-Control: public, max-age=10
+ETag: &quot;cET1bQ&quot;
+Content-Type: text/html
+Age: 0
+Connection: close
+Transfer-Encoding: chunked
+content-encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://www.demoblaze.com/
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, shrink-to-fit=no&quot;&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;&quot;&gt;
+  &lt;meta name=&quot;author&quot; content=&quot;&quot;&gt;
+  &lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=edge&quot;&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/png&quot; sizes=&quot;32x32&quot; href=&quot;blazemeter-favicon-32x32.png&quot;&gt;
+  &lt;link rel=&quot;icon&quot; type=&quot;image/png&quot; sizes=&quot;512x512&quot; href=&quot;blazemeter-favicon-512x512.png&quot;&gt;
+  &lt;link rel=&quot;apple-touch-icon&quot; href=&quot;blazemeter-favicon-512x512.png&quot;&gt;
+
+  &lt;title&gt;STORE&lt;/title&gt;
+  &lt;link href=&quot;node_modules/bootstrap/dist/css/bootstrap.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link href=&quot;node_modules/video.js/dist/video-js.min.css&quot; rel=&quot;stylesheet&quot;&gt;
+  &lt;link href=&quot;css/latofonts.css&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot;&gt;
+  &lt;link href=&quot;css/latostyle.css&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot;&gt;
+  &lt;style&gt;
+    .navbar-toggler {
+      z-index: 1;
+    }
+
+    @media (max-width: 800px) {
+      #carouselExampleIndicators {
+        display: none;
+      }
+    }
+
+    /* Temporary fix for img-fluid sizing within the carousel */
+
+    .carousel-item.active,
+    .carousel-item-next,
+    .carousel-item-prev {
+      display: block;
+    }
+
+    body {
+      font-size: 11pt;
+      /*padding-top: 50px;*/
+      color: #868688;
+      background-color: #FAFCFF;
+    }
+
+    nav {
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+    }
+
+    /*      .fixed-top{
+        position:absolute;
+
+      } */
+
+    #footc {
+      padding-bottom: 3rem;
+      padding-top: 3rem;
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+    }
+
+    #cat {
+      /*background-color: #e7e7e7*/
+      background: linear-gradient(135deg, #4c00ff, #00cfff);
+      box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+      color: white;
+      /*font-family: Lato;*/
+      font-size: 25px;
+      font-weight: bold;
+      /*font-style: normal;*/
+      /*font-variant: normal;*/
+    }
+
+    nav a {
+      color: white;
+      /*font-family: Lato;*/
+      font-size: 16px;
+      font-weight: bold;
+      /*color: #868688;*/
+    }
+
+    #itemc {
+      /*color:white;*/
+      /*font-family: Lato;*/
+      font-size: 20px;
+      font-weight: bold;
+      color: #666;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+      text-decoration: none;
+      text-shadow: 0 0 8px rgba(0, 170, 255, 0.5);
+    }
+
+    #nava {
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar-toggle .icon-bar {
+      background-color: #868688;
+    }
+
+    .starter-template {
+      padding: 40px 15px;
+      text-align: center;
+    }
+
+    .video-js {
+      margin: 0 auto;
+    }
+
+    input {
+      margin-top: 15px;
+      min-width: 450px;
+      padding: 5px;
+    }
+
+    #next2 {
+      cursor: pointer;
+      float: right;
+    }
+
+    .navbar-toggleable-md&gt;.container {
+      align-self: flex-start;
+    }
+
+    #carouselExampleIndicators {
+
+      /*width: 86%;*/
+      margin-left: 2%;
+      -webkit-box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+      -moz-box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+      box-shadow: 0px 11px 5px -1px rgba(0, 0, 0, 0.31);
+    }
+
+    #contcar {
+      position: absolute;
+      display: block;
+      left: calc(50% - 400px);
+      top: 22%;
+      z-index: 2;
+      margin-left: auto !important;
+      margin-right: auto;
+      align-items: center !important;
+      width: 800px;
+    }
+
+
+    .carousel-control-prev {
+      left: -10%;
+    }
+
+    .carousel-control-next {
+      right: -10%;
+    }
+
+    #contcont {
+      margin-top: 6%;
+    }
+
+    #article {
+      line-height: 1.5rem;
+      height: 4.7rem;
+      overflow: hidden;
+      text-overflow: -o-ellipsis-lastline;
+    }
+
+    h2.grrrr {
+      display: table;
+      white-space: nowrap;
+
+      &amp;:after {
+        border-top: 3px solid black;
+        content: &apos;&apos;;
+        display: table-cell;
+        position: relative;
+        top: 0.8em;
+        width: 30%;
+      }
+
+      &amp;:after {
+        left: 1.5%;
+      }
+    }
+
+    h4.grrrr {
+      position: relative;
+      overflow: hidden;
+    }
+
+
+    h4.grrrr:after {
+      display: inline-block;
+      content: &quot;&quot;;
+      height: 2px;
+      background: white;
+      position: absolute;
+      width: 22%;
+      top: 50%;
+      margin-top: 2px;
+      margin-left: 15px;
+    }
+
+    .py-5 {
+      padding-bottom: 1rem !important;
+      padding-top: 1rem !important;
+    }
+
+    #fotcont {
+      margin-left: 10%;
+    }
+
+    .slide-image {
+      width: 100%;
+    }
+
+    .carousel-holder {
+      margin-bottom: 30px;
+    }
+
+    .carousel-control,
+    .item {
+      border-radius: 4px;
+    }
+
+    /*#divcarcont{
+  align-self: flex-end;
+}*/
+
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+      padding: 0px !important;
+    }
+
+    .navbar-nav {
+      display: flex;
+    }
+
+    .navbar-toggleable-md .navbar-nav {
+      -moz-box-direction: normal;
+      -moz-box-orient: horizontal;
+      flex-direction: row;
+    }
+
+    .ml-auto {
+      margin-left: auto !important;
+    }
+
+    .navbar-collapse {
+      flex-basis: 44% !important;
+    }
+
+    .navbar-brand {
+      margin-right: 20rem;
+    }
+
+    .navbar-toggleable-md .navbar-nav .nav-link {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+
+    .navbar-toggleable-md .navbar-collapse {
+      /*display: contents;*/
+      width: 100%;
+    }
+
+    #narvbarx {
+      align-items: baseline !important;
+    }
+
+    .btn-success {
+      background-color: #34a853 !important;
+      border-color: #34a853 !important;
+      color: white !important;
+    }
+
+    .btn-success:hover {
+      background-color: #2d8f47 !important;
+      border-color: #2d8f47 !important;
+    }
+
+    #footc .thumbnail {
+      border: 1px solid transparent !important;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+  &lt;!-- modal --&gt;
+  &lt;div class=&quot;modal fade&quot; id=&quot;exampleModal&quot; tabindex=&quot;-1&quot; role=&quot;dialog&quot; aria-labelledby=&quot;exampleModalLabel&quot;
+    aria-hidden=&quot;true&quot;&gt;
+    &lt;div class=&quot;modal-dialog&quot; role=&quot;document&quot;&gt;
+      &lt;div class=&quot;modal-content&quot;&gt;
+        &lt;div class=&quot;modal-header&quot;&gt;
+          &lt;h5 class=&quot;modal-title&quot; id=&quot;exampleModalLabel&quot;&gt;New message&lt;/h5&gt;
+          &lt;button type=&quot;button&quot; class=&quot;close&quot; data-dismiss=&quot;modal&quot; aria-label=&quot;Close&quot;&gt;
+            &lt;span aria-hidden=&quot;true&quot;&gt;&amp;times;&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-body&quot;&gt;
+          &lt;form&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;recipient-name&quot; class=&quot;form-control-label&quot;&gt;Contact Email:&lt;/label&gt;
+              &lt;input type=&quot;text&quot; class=&quot;form-control&quot; id=&quot;recipient-email&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;recipient-name&quot; class=&quot;form-control-label&quot;&gt;Contact Name:&lt;/label&gt;
+              &lt;input type=&quot;text&quot; class=&quot;form-control&quot; id=&quot;recipient-name&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;message-text&quot; class=&quot;form-control-label&quot;&gt;Message:&lt;/label&gt;
+              &lt;textarea class=&quot;form-control&quot; id=&quot;message-text&quot;&gt;&lt;/textarea&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-footer&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn btn-secondary&quot; data-dismiss=&quot;modal&quot;&gt;Close&lt;/button&gt;
+          &lt;button type=&quot;button&quot; onclick=&quot;send()&quot; class=&quot;btn btn-primary&quot;&gt;Send message&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+
+  &lt;!-- end modal --&gt;
+
+  &lt;!-- modal SignIn --&gt;
+  &lt;div class=&quot;modal fade&quot; id=&quot;signInModal&quot; tabindex=&quot;-1&quot; role=&quot;dialog&quot; aria-labelledby=&quot;signInModalLabel&quot;
+    aria-hidden=&quot;true&quot;&gt;
+    &lt;div class=&quot;modal-dialog&quot; role=&quot;document&quot;&gt;
+      &lt;div class=&quot;modal-content&quot;&gt;
+        &lt;div class=&quot;modal-header&quot;&gt;
+          &lt;h5 class=&quot;modal-title&quot; id=&quot;signInModalLabel&quot;&gt;Sign up&lt;/h5&gt;
+          &lt;button type=&quot;button&quot; class=&quot;close&quot; data-dismiss=&quot;modal&quot; aria-label=&quot;Close&quot;&gt;
+            &lt;span aria-hidden=&quot;true&quot;&gt;&amp;times;&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-body&quot;&gt;
+          &lt;form&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;sign-username&quot; class=&quot;form-control-label&quot;&gt;Username:&lt;/label&gt;
+              &lt;input type=&quot;text&quot; class=&quot;form-control&quot; id=&quot;sign-username&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;sign-password&quot; class=&quot;form-control-label&quot;&gt;Password:&lt;/label&gt;
+              &lt;input type=&quot;password&quot; class=&quot;form-control&quot; id=&quot;sign-password&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label id=&quot;errors&quot; style=&quot;color:red&quot; class=&quot;form-control-label&quot;&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-footer&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn btn-secondary&quot; data-dismiss=&quot;modal&quot;&gt;Close&lt;/button&gt;
+          &lt;button type=&quot;button&quot; onClick=&quot;register()&quot; class=&quot;btn btn-primary&quot;&gt;Sign up&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- end modal --&gt;
+
+  &lt;!-- modal logIn --&gt;
+  &lt;div class=&quot;modal fade&quot; id=&quot;logInModal&quot; tabindex=&quot;-1&quot; role=&quot;dialog&quot; aria-labelledby=&quot;logInModalLabel&quot;
+    aria-hidden=&quot;true&quot;&gt;
+    &lt;div class=&quot;modal-dialog&quot; role=&quot;document&quot;&gt;
+      &lt;div class=&quot;modal-content&quot;&gt;
+        &lt;div class=&quot;modal-header&quot;&gt;
+          &lt;h5 class=&quot;modal-title&quot; id=&quot;logInModalLabel&quot;&gt;Log in&lt;/h5&gt;
+          &lt;button type=&quot;button&quot; class=&quot;close&quot; data-dismiss=&quot;modal&quot; aria-label=&quot;Close&quot;&gt;
+            &lt;span aria-hidden=&quot;true&quot;&gt;&amp;times;&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-body&quot;&gt;
+          &lt;form&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;log-name&quot; class=&quot;form-control-label&quot;&gt;Username:&lt;/label&gt;
+              &lt;input type=&quot;text&quot; class=&quot;form-control&quot; id=&quot;loginusername&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;log-pass&quot; class=&quot;form-control-label&quot;&gt;Password:&lt;/label&gt;
+              &lt;input type=&quot;password&quot; class=&quot;form-control&quot; id=&quot;loginpassword&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;label for=&quot;log-pass&quot; id=&quot;errorl&quot; class=&quot;form-control-label&quot;&gt;&lt;/label&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-footer&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn btn-secondary&quot; data-dismiss=&quot;modal&quot;&gt;Close&lt;/button&gt;
+          &lt;button type=&quot;button&quot; onClick=&quot;logIn()&quot; class=&quot;btn btn-primary&quot;&gt;Log in&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- end modal --&gt;
+
+  &lt;!-- modal video --&gt;
+  &lt;div class=&quot;modal fade&quot; id=&quot;videoModal&quot; role=&quot;dialog&quot;&gt;
+    &lt;div class=&quot;modal-dialog&quot;&gt;
+      &lt;div class=&quot;modal-content&quot;&gt;
+        &lt;div class=&quot;modal-header&quot;&gt;
+          &lt;h5 class=&quot;modal-title&quot; id=&quot;videoModalLabel&quot;&gt;About us&lt;/h5&gt;
+          &lt;button type=&quot;button&quot; class=&quot;close&quot; data-dismiss=&quot;modal&quot; aria-label=&quot;Close&quot;&gt;
+            &lt;span aria-hidden=&quot;true&quot;&gt;&amp;times;&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-body&quot;&gt;
+          &lt;form&gt;
+            &lt;div class=&quot;form-group&quot;&gt;
+              &lt;video poster=&quot;imgs/front.jpg&quot; id=example-video width=400 height=320 class=&quot;video-js&quot; controls&gt;
+              &lt;/video&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;modal-footer&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;btn btn-secondary&quot; data-dismiss=&quot;modal&quot;&gt;Close&lt;/button&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Navigation --&gt;
+  &lt;nav style=&quot;height:350px&quot; id=&quot;narvbarx&quot; class=&quot;navbar navbar-toggleable-md bg-inverse&quot;&gt;
+    &lt;button class=&quot;navbar-toggler navbar-toggler-right&quot; type=&quot;button&quot; data-toggle=&quot;collapse&quot;
+      data-target=&quot;#navbarExample&quot; aria-controls=&quot;navbarExample&quot; aria-expanded=&quot;false&quot; aria-label=&quot;Toggle navigation&quot;&gt;
+      &lt;span class=&quot;navbar-toggler-icon&quot;&gt;&lt;/span&gt;
+    &lt;/button&gt;
+    &lt;a class=&quot;navbar-brand&quot; id=&quot;nava&quot; href=&quot;index.html&quot;&gt;&lt;img width=50 height=50 style=&quot;margin-right:10px&quot; src=&quot;blazemeter-favicon-512x512.png&quot;&gt;
+      PRODUCT STORE&lt;/a&gt;
+    &lt;div class=&quot;navbar-collapse&quot; id=&quot;navbarExample&quot;&gt;
+      &lt;ul class=&quot;navbar-nav ml-auto&quot;&gt;
+        &lt;li class=&quot;nav-item active&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;index.html&quot;&gt;Home &lt;span class=&quot;sr-only&quot;&gt;(current)&lt;/span&gt;&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; data-toggle=&quot;modal&quot; data-target=&quot;#exampleModal&quot; href=&quot;#&quot;&gt;Contact&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; data-toggle=&quot;modal&quot; data-target=&quot;#videoModal&quot; href=&quot;#&quot;&gt;About us&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; id=&quot;cartur&quot; href=&quot;cart.html&quot;&gt;Cart&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;#&quot; id=&quot;login2&quot; data-toggle=&quot;modal&quot; data-target=&quot;#logInModal&quot;&gt;Log in&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;#&quot; style=&quot;display:none&quot; id=&quot;logout2&quot; onClick=&quot;logOut()&quot;&gt;Log out&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;#&quot; style=&quot;display:none&quot; id=&quot;nameofuser&quot;&gt;&lt;/a&gt;
+        &lt;/li&gt;
+        &lt;li class=&quot;nav-item&quot;&gt;
+          &lt;a class=&quot;nav-link&quot; href=&quot;#&quot; id=&quot;signin2&quot; data-toggle=&quot;modal&quot; data-target=&quot;#signInModal&quot;&gt;Sign up&lt;/a&gt;
+        &lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/div&gt;
+    &lt;div id=&quot;contcar&quot; class=&quot;lg-9 md-6&quot;&gt;
+      &lt;div id=&quot;carouselExampleIndicators&quot; class=&quot;carousel slide&quot; data-ride=&quot;carousel&quot;&gt;
+        &lt;ol class=&quot;carousel-indicators&quot;&gt;
+          &lt;li data-target=&quot;#carouselExampleIndicators&quot; data-slide-to=&quot;0&quot; class=&quot;active&quot;&gt;&lt;/li&gt;
+          &lt;li data-target=&quot;#carouselExampleIndicators&quot; data-slide-to=&quot;1&quot;&gt;&lt;/li&gt;
+          &lt;li data-target=&quot;#carouselExampleIndicators&quot; data-slide-to=&quot;2&quot;&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+        &lt;div class=&quot;carousel-inner&quot;&gt;
+          &lt;div class=&quot;carousel-item active&quot;&gt;
+            &lt;img class=&quot;d-block img-fluid&quot; src=&quot;Samsung1.jpg&quot; alt=&quot;First slide&quot;&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;carousel-item&quot;&gt;
+            &lt;img class=&quot;d-block img-fluid&quot; src=&quot;nexus1.jpg&quot; alt=&quot;Second slide&quot;&gt;
+          &lt;/div&gt;
+          &lt;div class=&quot;carousel-item&quot;&gt;
+            &lt;img class=&quot;d-block img-fluid&quot; src=&quot;iphone1.jpg&quot; alt=&quot;Third slide&quot;&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;a class=&quot;carousel-control-prev&quot; href=&quot;#carouselExampleIndicators&quot; role=&quot;button&quot; data-slide=&quot;prev&quot;&gt;
+          &lt;span class=&quot;carousel-control-prev-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;sr-only&quot;&gt;Previous&lt;/span&gt;
+        &lt;/a&gt;
+        &lt;a class=&quot;carousel-control-next&quot; href=&quot;#carouselExampleIndicators&quot; role=&quot;button&quot; data-slide=&quot;next&quot;&gt;
+          &lt;span class=&quot;carousel-control-next-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;sr-only&quot;&gt;Next&lt;/span&gt;
+        &lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/nav&gt;
+
+
+  &lt;div class=&quot;container&quot; id=&quot;contcont&quot;&gt;
+
+    &lt;div class=&quot;row&quot;&gt;
+
+      &lt;div class=&quot;col-lg-3&quot;&gt;
+        &lt;div class=&quot;list-group&quot;&gt;
+          &lt;a href=&quot;&quot; class=&quot;list-group-item&quot; id=&quot;cat&quot;&gt;CATEGORIES&lt;/a&gt;
+          &lt;a href=&quot;#&quot; id=&quot;itemc&quot; onClick=&quot;byCat(&apos;phone&apos;)&quot; class=&quot;list-group-item&quot;&gt;Phones&lt;/a&gt;
+          &lt;a href=&quot;#&quot; id=&quot;itemc&quot; onClick=&quot;byCat(&apos;notebook&apos;)&quot; class=&quot;list-group-item&quot;&gt;Laptops&lt;/a&gt;
+          &lt;a href=&quot;#&quot; id=&quot;itemc&quot; onClick=&quot;byCat(&apos;monitor&apos;)&quot; class=&quot;list-group-item&quot;&gt;Monitors&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;col-lg-9&quot;&gt;
+        &lt;!-- &lt;div class=&quot;container&quot;&gt; --&gt;
+
+        &lt;div class=&quot;row&quot; id=&quot;tbodyid&quot;&gt;
+        &lt;/div&gt;
+        &lt;form name=&quot;frm&quot; id=&quot;frm&quot; style=&quot;float: right;&quot; onsubmit=&quot;return false&quot;&gt;
+          &lt;!-- &lt;button type=&quot;button&quot; id=&quot;next2&quot; class=&quot;btn btn-success&quot;&gt;Next &gt;&lt;/button&gt; --&gt;
+          &lt;ul class=&quot;pagination&quot;&gt;
+            &lt;li class=&quot;page-item&quot;&gt;&lt;button class=&quot;page-link&quot; id=&quot;prev2&quot;&gt;Previous&lt;/button&gt;&lt;/li&gt;
+            &lt;li class=&quot;page-item&quot;&gt;&lt;button class=&quot;page-link&quot; id=&quot;next2&quot;&gt;Next&lt;/button&gt;&lt;/li&gt;
+          &lt;/ul&gt;
+
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;script src=&quot;node_modules/jquery/dist/jquery.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;node_modules/video.js/dist/video.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;node_modules/videojs-contrib-hls/dist/videojs-contrib-hls.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;node_modules/tether/dist/js/tether.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script src=&quot;node_modules/bootstrap/dist/js/bootstrap.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script type=&quot;text/javascript&quot; src=&quot;js/index.js&quot;&gt;&lt;/script&gt;
+
+  &lt;div id=&quot;footc&quot;&gt;
+    &lt;div id=&quot;fotcont&quot; class=&quot;row&quot;&gt;
+      &lt;div class=&quot;col-sm-4 col-lg-4 col-md-4&quot;&gt;
+        &lt;div class=&quot;thumbnail&quot;&gt;
+          &lt;div class=&quot;caption&quot;&gt;
+            &lt;h4 class=&quot;grrrr&quot;&gt;&lt;b&gt;About Us&lt;/b&gt;&lt;/h4&gt;
+            &lt;p&gt;We believe performance needs to be validated at every stage of the software development cycle and our
+              open source compatible, massively scalable platform makes that a reality.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;col-sm-3 col-lg-3 col-md-3&quot;&gt;
+        &lt;div class=&quot;thumbnail&quot;&gt;
+          &lt;div class=&quot;caption&quot;&gt;
+            &lt;h4 class=&quot;grrrr&quot;&gt;&lt;b&gt;Get in Touch&lt;/b&gt;&lt;/h4&gt;
+            &lt;p&gt;Address: 2390 El Camino Real&lt;/p&gt;
+            &lt;p&gt;Phone: +440 123456&lt;/p&gt;
+            &lt;p&gt;Email: demo@blazemeter.com &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;col-sm-4 col-lg-4 col-md-4&quot;&gt;
+        &lt;div class=&quot;thumbnail&quot;&gt;
+          &lt;div class=&quot;caption&quot;&gt;
+            &lt;h4&gt;&lt;img width=50 height=50 style=&quot;margin-right:10px&quot; src=&quot;blazemeter-favicon-512x512.png&quot;&gt; PRODUCT STORE&lt;/h4&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+    &lt;footer class=&quot;py-5 bg-inverse&quot;&gt;
+      &lt;p class=&quot;m-0 text-center text-white&quot;&gt;Copyright &amp;copy; Product Store&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=3ea52400-ca85-cea7-9e81-c3d2fa4fe128</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/index.html</java.net.URL>
+</httpSample>
+
+</testResults>
